@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Viacheslav Meshchaninov — PhD candidate in generative AI</title>
-  <meta name="description" content="Personal website of Viacheslav Meshchaninov, PhD candidate in generative AI at Constructor University Bremen. Research in diffusion models for text and protein generation." />
+  <title>Viacheslav Meshchaninov — Senior Research Scientist &amp; PhD Candidate</title>
+  <meta name="description" content="Personal website of Viacheslav Meshchaninov, Senior Research Scientist &amp; PhD Candidate. Disaggregated inference, multi-agent LLMs, and diffusion models." />
   <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/latin-modern-sans" />
   <link rel="stylesheet" href="./global.css" />
   <link rel="stylesheet" href="./index.css" />
@@ -117,10 +117,10 @@
   <!-- ============ MAIN ============ -->
   <main class="main">
     <nav class="top-nav" aria-label="Page sections">
+      <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#education">Education</a>
-      <a href="#experience">Experience</a>
-      <a href="./CV_Meshchaninov.pdf?v=6" target="_blank" rel="noopener noreferrer">CV</a>
+      <a href="./CV_Meshchaninov.pdf?v=7" target="_blank" rel="noopener noreferrer">CV</a>
     </nav>
 
     <header class="hero">
@@ -128,7 +128,8 @@
         <span class="first-name">Viacheslav</span>
         <span class="last-name">Meshchaninov</span>
       </h1>
-      <p class="subtitle">PhD candidate in generative AI</p>
+      <p class="subtitle">Senior Research Scientist &amp; PhD Candidate</p>
+      <p class="entry-meta">Disaggregated inference, multi-agent LLMs, diffusion models</p>
       <p class="bio">
         Hello, I'm a PhD student in computer science at Constructor University, Bremen, where my
         research is focused on generative and diffusion models for discrete data such as proteins
@@ -138,6 +139,53 @@
         resource for other researchers and enthusiasts in the field.
       </p>
     </header>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="content-section" id="experience">
+      <h2 class="section-title">Experience</h2>
+
+      <article class="entry">
+        <p class="entry-year">2026–Now</p>
+        <h3 class="entry-title">Founding Senior Research Scientist</h3>
+        <p class="entry-meta">Mostik AI</p>
+        <p class="entry-body">One of the first six team members of an AI lab building disaggregated inference and multi-agent latent communication. Designed a pipeline that splits prefill and decode across different GPUs and combines GPU and LPU chips by transferring compressed hidden states directly between models (up to 753B → 4B) rather than text or full KV caches.</p>
+      </article>
+
+      <article class="entry">
+        <p class="entry-year">2024–2026</p>
+        <h3 class="entry-title">Research Lead</h3>
+        <p class="entry-meta">Bayes Group, Centre of Deep Learning and Bayesian Methods</p>
+        <p class="entry-body">Founded and led research subgroups (9 PhD and MSc students) working on latent and masked diffusion for text and biological sequences. Set the research agenda and mentored students from initial experiments to publication, resulting in 4 published papers (2 as senior author).</p>
+      </article>
+
+      <article class="entry">
+        <p class="entry-year">2022–2024</p>
+        <h3 class="entry-title">Research Scientist, Generative AI</h3>
+        <p class="entry-meta">Bayes Group, Centre of Deep Learning and Bayesian Methods</p>
+        <p class="entry-body">Investigated diffusion probabilistic models for text generation in natural-language and de novo protein design. Trained diffusion language models (up to 7B parameters) using configurations up to 32 GPUs. Results published in four accepted A*-ranked conference papers.</p>
+      </article>
+
+      <article class="entry">
+        <p class="entry-year">2021–2022</p>
+        <h3 class="entry-title">Research Engineer, Image &amp; Video Super-Resolution</h3>
+        <p class="entry-meta">Graphics and Media Lab</p>
+        <p class="entry-body">Created a self-supervised detector that flags AI-upscaled videos via contrastive learning.</p>
+      </article>
+
+      <article class="entry">
+        <p class="entry-year">2021</p>
+        <h3 class="entry-title">Machine Learning Intern, Voice-Assistant Quality Analytics</h3>
+        <p class="entry-meta">Yandex Alice</p>
+        <p class="entry-body">Built an internal diagnostic tool that scans Alice voice-assistant logs to surface conversational ambiguities and other dialog-routing errors, giving engineers a fast, searchable queue of issues to fix.</p>
+      </article>
+
+      <article class="entry">
+        <p class="entry-year">2020</p>
+        <h3 class="entry-title">Software Engineering Intern, Image &amp; Video Super-Resolution</h3>
+        <p class="entry-meta">Intel</p>
+        <p class="entry-body">Developed a benchmarking toolkit that analyzes and compares full-reference, neural-network video-quality metrics.</p>
+      </article>
+    </section>
 
     <!-- ===== PUBLICATIONS ===== -->
     <section class="content-section" id="publications">
@@ -314,53 +362,6 @@
         <p class="entry-year">2018–2022</p>
         <h3 class="entry-title">Bachelor's in Computational Mathematics, GPA: 5.0/5.0</h3>
         <p class="entry-body">Moscow State University</p>
-      </article>
-    </section>
-
-    <!-- ===== EXPERIENCE ===== -->
-    <section class="content-section" id="experience">
-      <h2 class="section-title">Experience</h2>
-
-      <article class="entry">
-        <p class="entry-year">2026–Now</p>
-        <h3 class="entry-title">Founding Senior Research Scientist</h3>
-        <p class="entry-meta">Mostik AI</p>
-        <p class="entry-body">One of the first six team members of an AI lab building latent communication between language models. Developed a method in which frozen LLMs of different families exchange hidden-state latents through a trainable bridge instead of text, and scaled it from toy experiments to a 753B → 4B model pair with an SFT → RL (GRPO) post-training pipeline on B200/H200 GPUs.</p>
-      </article>
-
-      <article class="entry">
-        <p class="entry-year">2024–2026</p>
-        <h3 class="entry-title">Research Team Lead</h3>
-        <p class="entry-meta">Bayes Group, Centre of Deep Learning and Bayesian Methods</p>
-        <p class="entry-body">Built and led three research teams of PhD students working on diffusion models for text and biological sequences. Set the research directions and mentored students from first experiments to publication; the teams published 4 papers over this period.</p>
-      </article>
-
-      <article class="entry">
-        <p class="entry-year">2022–2024</p>
-        <h3 class="entry-title">Research Scientist, Generative AI</h3>
-        <p class="entry-meta">Bayes Group, Centre of Deep Learning and Bayesian Methods</p>
-        <p class="entry-body">Investigated diffusion probabilistic models for text generation in natural-language and de novo protein design. Trained diffusion language models (up to 7B parameters) using configurations up to 32 GPUs. Results published in four accepted A*-ranked conference papers.</p>
-      </article>
-
-      <article class="entry">
-        <p class="entry-year">2021–2022</p>
-        <h3 class="entry-title">Research Engineer, Image &amp; Video Super-Resolution</h3>
-        <p class="entry-meta">Graphics and Media Lab</p>
-        <p class="entry-body">Created a self-supervised detector that flags AI-upscaled videos via contrastive learning.</p>
-      </article>
-
-      <article class="entry">
-        <p class="entry-year">2021</p>
-        <h3 class="entry-title">Machine Learning Intern, Voice-Assistant Quality Analytics</h3>
-        <p class="entry-meta">Yandex Alice</p>
-        <p class="entry-body">Built an internal diagnostic tool that scans Alice voice-assistant logs to surface conversational ambiguities and other dialog-routing errors, giving engineers a fast, searchable queue of issues to fix.</p>
-      </article>
-
-      <article class="entry">
-        <p class="entry-year">2020</p>
-        <h3 class="entry-title">Software Engineering Intern, Image &amp; Video Super-Resolution</h3>
-        <p class="entry-meta">Intel</p>
-        <p class="entry-body">Developed a benchmarking toolkit that analyzes and compares full-reference, neural-network video-quality metrics.</p>
       </article>
     </section>
 
