@@ -30,7 +30,7 @@
         <span>Github</span>
       </a>
 
-      <a class="contact-link" href="https://x.com/Viacheslav91112" target="_blank" rel="noopener noreferrer">
+      <a class="contact-link" href="https://x.com/ViacheslavMesh" target="_blank" rel="noopener noreferrer">
         <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
         </svg>
@@ -54,6 +54,11 @@
 
     <section class="sidebar-block">
       <h2 class="section-title">News</h2>
+
+      <article class="news-item">
+        <h3 class="news-date">18.12.2026</h3>
+        <p>Three papers accepted to ICLR 2027!</p>
+      </article>
 
       <article class="news-item">
         <h3 class="news-date">22.11.2026</h3>
@@ -120,7 +125,7 @@
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#education">Education</a>
-      <a href="./CV_Meshchaninov.pdf?v=7" target="_blank" rel="noopener noreferrer">CV</a>
+      <a href="./CV_Meshchaninov.pdf?v=8" target="_blank" rel="noopener noreferrer">CV</a>
     </nav>
 
     <header class="hero">
@@ -149,14 +154,14 @@
         <p class="entry-year">2024–2026</p>
         <h3 class="entry-title">Research Lead</h3>
         <p class="entry-meta">Bayes Group, Centre of Deep Learning and Bayesian Methods</p>
-        <p class="entry-body">Founded and led research subgroups (9 PhD and MSc students) working on latent and masked diffusion for text and biological sequences. Set the research agenda and mentored students from initial experiments to publication, resulting in 4 published papers (2 as senior author).</p>
+        <p class="entry-body">Founded and led two research subgroups (9 PhD and MSc students) working on latent and masked diffusion for text and biological sequences, setting the research agenda and mentoring students from initial experiments to publication. Published 10 peer-reviewed papers during this tenure.</p>
       </article>
 
       <article class="entry">
         <p class="entry-year">2022–2024</p>
         <h3 class="entry-title">Research Scientist, Generative AI</h3>
         <p class="entry-meta">Bayes Group, Centre of Deep Learning and Bayesian Methods</p>
-        <p class="entry-body">Investigated diffusion probabilistic models for text generation in natural-language and de novo protein design. Trained diffusion language models (up to 7B parameters) using configurations up to 32 GPUs. Results published in four accepted A*-ranked conference papers.</p>
+        <p class="entry-body">Investigated diffusion probabilistic models for text generation in natural language and de novo protein design, resulting in 4 accepted A*-ranked conference papers (AAAI Oral, ICML, NeurIPS, ICLR).</p>
       </article>
 
       <article class="entry">
@@ -184,7 +189,38 @@
     <!-- ===== PUBLICATIONS ===== -->
     <section class="content-section" id="publications">
       <h2 class="section-title">Publications</h2>
-      <p class="entry-body">13 peer-reviewed publications · 6 as (co-)first author · 2 as senior author (* denotes shared first authorship or supervision)</p>
+      <p class="entry-body">14 peer-reviewed publications · 6 as (co-)first author · 2 as senior author (* denotes shared first authorship or supervision)</p>
+
+      <article class="entry">
+        <h3 class="entry-title">How to Train Your Latent Flow Map for Few-Step Text Generation</h3>
+        <p class="entry-meta">Maksim Semenov, Nikita Balagansky, Ilya Drobyshevskiy, Dmitry Baranchuk, Nikita Gushchin, Daniil Gavrilov, Aibek Alanov, <strong>Viacheslav Meshchaninov</strong></p>
+        <p class="entry-body">Distills a latent diffusion language model into a few-step flow map within its own co-trained latent space while aligning the decoder and tracking teacher, outperforming prior flow-map language models on OpenWebText and GSM8K at small step budgets.</p>
+        <div class="badges">
+          <span class="badge badge-tag">Senior author</span>
+          <span class="badge">ICLR 2027</span>
+          <a class="badge" href="https://openreview.net/forum?id=bPRgkZ2qJC" target="_blank" rel="noopener noreferrer">PDF</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">A Spectral Perspective on Continuous Diffusion Language Models</h3>
+        <p class="entry-meta">Nikita Starodubcev, Denis Kuznedelev, Ilia Sudakov, <strong>Viacheslav Meshchaninov</strong>, Dmitry Baranchuk</p>
+        <p class="entry-body">Shows that continuous diffusion language model representations follow an approximate power-law spectrum where high frequencies encode critical token and positional information, and introduces a frequency-aware diffusion schedule that improves text generation quality.</p>
+        <div class="badges">
+          <span class="badge">ICLR 2027</span>
+          <a class="badge" href="https://openreview.net/forum?id=9D0MMjtW7l" target="_blank" rel="noopener noreferrer">PDF</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">Representation-Space MMD for Diffusion Language Models</h3>
+        <p class="entry-meta">Ilya Drobyshevskiy*, Ilia Sudakov*, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, <strong>Viacheslav Meshchaninov</strong>, Nikita Gushchin, Dmitry Baranchuk</p>
+        <p class="entry-body">Post-trains discrete and continuous diffusion language models (up to 16B) by minimizing MMD in the token-level feature space of a frozen pretrained DLM without full sampling trajectories, improving perplexity-entropy and accuracy-compute trade-offs on OpenWebText, GSM8K, and code.</p>
+        <div class="badges">
+          <span class="badge">ICLR 2027</span>
+          <a class="badge" href="https://arxiv.org/pdf/2610.06648" target="_blank" rel="noopener noreferrer">PDF</a>
+        </div>
+      </article>
 
       <article class="entry">
         <h3 class="entry-title">How to Train Your Latent Diffusion Language Model Jointly With the Latent Space</h3>
@@ -218,16 +254,6 @@
       </article>
 
       <article class="entry">
-        <h3 class="entry-title">Representation-Space MMD for Few-step Continuous Diffusion Language Models</h3>
-        <p class="entry-meta">Ilya Drobyshevskiy, Maksim Semenov, Ilia Sudakov, Nikita Gushchin, Nikita Balagansky, <strong>Viacheslav Meshchaninov</strong>, Dmitry Baranchuk</p>
-        <p class="entry-body">This work distills continuous diffusion language models into a one-step generator by minimizing MMD in the frozen teacher's representation space, outperforming prior few-step methods on OpenWebText and GSM8K.</p>
-        <div class="badges">
-          <span class="badge">BeNTo Workshop NeurIPS 2026</span>
-          <a class="badge" href="https://arxiv.org/abs/2610.06648" target="_blank" rel="noopener noreferrer">PDF</a>
-        </div>
-      </article>
-
-      <article class="entry">
         <h3 class="entry-title">One-step Optimal Transport via Regularized Distribution Matching Distillation</h3>
         <p class="entry-meta">Denis Rakitin, Ivan Shchekotov, <strong>Viacheslav Meshchaninov</strong>, Dmitry Vetrov</p>
         <p class="entry-body">This work offers a highly efficient one-step generation process, significantly reducing the computational cost and time required for solving image-to-image translation problems.</p>
@@ -254,6 +280,17 @@
         <div class="badges">
           <span class="badge">ICML 2026</span>
           <a class="badge" href="https://openreview.net/pdf?id=ktRyGKpt9U" target="_blank" rel="noopener noreferrer">PDF</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">AIR: Inference-Time Refinement for Discrete-Diffusion Antibody Humanization</h3>
+        <p class="entry-meta">Anna Karpova, Andrey Shevtsov, <strong>Viacheslav Meshchaninov*</strong>, Pavel Strashnov*</p>
+        <p class="entry-body">AIR refines discrete-diffusion antibody humanization at inference time, steering sequences toward higher humanness while preserving binding-relevant properties without retraining.</p>
+        <div class="badges">
+          <span class="badge badge-tag">Co-senior author</span>
+          <span class="badge">GenBio Workshop ICML 2026</span>
+          <a class="badge" href="https://openreview.net/forum?id=cgTGw5n6HV" target="_blank" rel="noopener noreferrer">PDF</a>
         </div>
       </article>
 
@@ -298,34 +335,12 @@
       </article>
 
       <article class="entry">
-        <h3 class="entry-title">Latent Space Co-training for Few-Step Text Generation</h3>
-        <p class="entry-meta">Maksim Semenov, Nikita Balagansky, Ilya Drobyshevskiy, Dmitry Baranchuk, Nikita Gushchin, Daniil Gavrilov, Aibek Alanov, <strong>Viacheslav Meshchaninov</strong></p>
-        <p class="entry-body">CoFlow enables few-step text generation by distilling a flow map inside the latent space of a latent diffusion model while the encoder keeps adapting, outperforming prior flow-map language models on OpenWebText and GSM8K at small step budgets.</p>
-        <div class="badges">
-          <span class="badge badge-tag">Senior author</span>
-          <span class="badge">BeNTo Workshop NeurIPS 2026</span>
-          <a class="badge" href="https://openreview.net/forum?id=vqMoJMqAbO" target="_blank" rel="noopener noreferrer">PDF</a>
-        </div>
-      </article>
-
-      <article class="entry">
-        <h3 class="entry-title">AIR: Inference-Time Refinement for Discrete-Diffusion Antibody Humanization</h3>
-        <p class="entry-meta">Anna Karpova, Andrey Shevtsov, <strong>Viacheslav Meshchaninov*</strong>, Pavel Strashnov*</p>
-        <p class="entry-body">AIR refines discrete-diffusion antibody humanization at inference time, steering sequences toward higher humanness while preserving binding-relevant properties without retraining.</p>
-        <div class="badges">
-          <span class="badge badge-tag">Co-senior author</span>
-          <span class="badge">GenBio Workshop ICML 2026</span>
-          <a class="badge" href="https://openreview.net/forum?id=cgTGw5n6HV" target="_blank" rel="noopener noreferrer">PDF</a>
-        </div>
-      </article>
-
-      <article class="entry">
         <h3 class="entry-title">ReMaRL: Learning to Unmask and Remask in Frozen Diffusion Language Models</h3>
         <p class="entry-meta">Egor Shibaev, Danila Biktimirov, Ivan Klimov, Artem Makoian, <strong>Viacheslav Meshchaninov</strong>, Dmitry Vetrov</p>
         <p class="entry-body">ReMaRL trains a lightweight policy with reinforcement learning to decide which tokens to unmask, keep or remask in a frozen masked diffusion language model, achieving the best math and code accuracy at small inference budgets.</p>
         <div class="badges">
           <span class="badge">Preprint</span>
-          <a class="badge" href="https://arxiv.org/pdf/2611.2257" target="_blank" rel="noopener noreferrer">PDF</a>
+          <a class="badge" href="https://arxiv.org/pdf/2611.22576" target="_blank" rel="noopener noreferrer">PDF</a>
         </div>
       </article>
 
